@@ -3,7 +3,6 @@
 
 using System.CommandLine;
 using System.CommandLine.Parsing;
-using System.Text.Json.Serialization.Metadata;
 using Azure.Messaging.ServiceBus;
 using AzureMcp.Arguments.ServiceBus.Queue;
 using AzureMcp.Models.Argument;
@@ -76,7 +75,6 @@ public sealed class QueuePeekCommand : SubscriptionCommand<QueuePeekArguments>
                 args.Namespace!,
                 args.Name!,
                 args.MaxMessages ?? 1,
-                args.Subscription!,
                 args.Tenant,
                 args.RetryPolicy);
 
